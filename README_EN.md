@@ -2,6 +2,8 @@
 
 [中文说明](README.md) | English
 
+![Screenshot](docs/screenshot.png)
+
 A repair tool for the Steam version of Battlefield 3: automatic
 diagnostics plus one-click fixes organised by symptom.
 

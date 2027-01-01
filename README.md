@@ -2,6 +2,8 @@
 
 中文 | [English](README_EN.md)
 
+![工具界面](docs/screenshot.png)
+
 针对 Steam 版《战地3》各种启动问题的修复工具：自动检测 + 按症状一键修复。
 
 ## 下载
